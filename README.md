@@ -79,14 +79,11 @@ Install OpenCV:
 pip install opencv-python
 Run fall detection script:
 python fall_detection.py
-📸 Demo & Results
+<img width="334" height="227" alt="image" src="https://github.com/user-attachments/assets/2c31177e-19b6-4c9a-9068-c429a16aae92" />
+<img width="344" height="220" alt="image" src="https://github.com/user-attachments/assets/61f0e095-5e42-42e1-9b90-6fb6fa7f6620" />
 
-(Add images/videos of:)
 
-Wearable band
-Sensor readings
-Fall detection test
-CCTV detection output
+
 🎯 Future Improvements
 📱 Mobile app integration
 🧠 AI/ML-based fall detection
